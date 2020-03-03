@@ -2,8 +2,7 @@ In your broadcast config, you have the option of specifying sounds that will be 
 
 You can implement a sound in your config by adding it under a broadcast section like so:
 
-`
-# Broadcast list.
+`# Broadcast list.
 broadcasts:
 
   # Our custom broadcast.
